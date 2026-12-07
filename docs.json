@@ -99,6 +99,23 @@
             ]
           },
           {
+            "group": "Foam patterns",
+            "pages": [
+              "foam-preview/overview",
+              "foam-preview/drawing-and-editing",
+              "foam-preview/thickness-and-forming",
+              "foam-preview/edge-style",
+              "foam-preview/layers-and-materials",
+              {
+                "group": "Tutorial and help",
+                "pages": [
+                  "foam-preview/tutorial-layered-bracer",
+                  "foam-preview/troubleshooting"
+                ]
+              }
+            ]
+          },
+          {
             "group": "Painting",
             "pages": [
               "painting/paint-materials",
@@ -145,28 +162,6 @@
           }
         ],
         "hidden": true
-      },
-      {
-        "tab": "Foam patterns",
-        "groups": [
-          {
-            "group": "Foam patterns",
-            "pages": [
-              "foam-preview/overview",
-              "foam-preview/drawing-and-editing",
-              "foam-preview/thickness-and-forming",
-              "foam-preview/edge-style",
-              "foam-preview/layers-and-materials"
-            ]
-          },
-          {
-            "group": "Tutorial and help",
-            "pages": [
-              "foam-preview/tutorial-layered-bracer",
-              "foam-preview/troubleshooting"
-            ]
-          }
-        ]
       }
     ]
   },
