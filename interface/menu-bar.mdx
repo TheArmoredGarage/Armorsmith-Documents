@@ -4,10 +4,6 @@ sidebarTitle: "Menu Bar"
 description: "A quick reference for the File, Avatar, Edit, View, Settings, Window, and Help menus in Armorsmith Designer."
 ---
 
-<Info>
-These instructions are for **Armorsmith Designer 2.1.1.0**. Earlier versions, including 2.1.0.10, can show different panels and labels.
-</Info>
-
 The menu bar runs across the top of the Armorsmith Designer window. Use it to manage files, edit your avatar and costume parts, arrange panels, and find help. The tables group commands by purpose; availability depends on the selected object and view.
 
 ## File menu
@@ -22,7 +18,8 @@ Use **File** to create, open, save, import, and export costume files and pattern
 | **Merge** | Merge an existing costume file with the costume you have open. |
 | **Save** | Save to the current file location. For a costume you have never saved, this opens **Save As**. Shortcut: **Ctrl+S**. |
 | **Save As** | Save the costume with a new name or in a new location. Shortcut: **Ctrl+Shift+S**. |
-| [**Publish Costume**](/interface/costume-files#publish-one-file-for-sharing) | Package the current costume into one `.costume` file for sharing, including required linked sources. Your working costume stays open. |
+| [**Publish Costume**](/interface/costume-files#publish-one-file-for-sharing) | Package the current costume into one `.costume` file for an offline handoff, including required linked sources. Your working costume stays open. |
+| [**Share Costume...**](/online/share-costume) | Publish an optimized preview to the online Viewer and copy a sharing link. |
 | **New Workspace** | Create a blank workspace for making templates with the 2D spline tools. |
 | [**Import**](/parts/importing-models) | Import a model into a workspace. For OBJ/STL/3MF/FBX, choose storage and review orientation and size before attaching it to the avatar. |
 | **Recent Imports** | Open a submenu of recently imported files. |
@@ -32,7 +29,7 @@ Use **File** to create, open, save, import, and export costume files and pattern
 | **Print To JPG** | Save generated templates as separate image files for sharing or printing at a print shop. |
 | **Quit** | Close the application. |
 
-In builds with the costume storage overhaul, **Save As** defaults to `.costume` and also offers legacy `.armor` saves. **Open** and **Merge** show both formats by default. See [Costume files](/interface/costume-files) for companion folders, published bundles, and legacy compatibility.
+**Save As** defaults to `.costume` and also offers legacy `.armor` saves. **Open** and **Merge** show both formats by default. See [Costume files](/interface/costume-files) for companion folders, published bundles, and legacy compatibility.
 
 ## Avatar menu
 
@@ -41,6 +38,7 @@ Use **Avatar** to edit measurements and poses, load a custom model, and save ava
 | Command | What it does |
 | --- | --- |
 | [**Edit Avatar**](/avatar/creating-your-avatar) | Open avatar customization in Workbench Edit to set measurements, hair, colors, and local shape details before fitting costume parts. |
+| [**Request Measurements…**](/online/measurement-requests) | Send an invitation for someone to supply their body measurements and return an avatar. |
 | [**Edit Pose**](/avatar/posing) | Enter pose editing mode. Select sphere joints and use **Translate** to move them, or select bones and use **Rotate** to turn them. |
 | **Reset Avatar** | Restore the default pose and proportions, discarding avatar customizations. |
 | **Reset Pose** | Restore the default pose, discarding pose changes. |
@@ -98,7 +96,7 @@ Use **Settings** to change application preferences and the profile included with
 | Command | What it does |
 | --- | --- |
 | [**Preferences**](/interface/preferences) | Open the dialog for changing application settings. |
-| **Edit Profile** | Edit the profile bundled with saved costumes. You can include your information, social media details, and logo as a watermark when sharing a costume. |
+| [**Profile**](/online/creator-profile) | Edit your Creator Profile, connect your online account, synchronize creator information, and control public profile visibility. |
 
 ## Window menu
 
@@ -139,7 +137,7 @@ Use **Help** to find documentation, updates, support, and community resources.
 - **Check for updates.** Use **Help → Check For Updates**, then read the changelog to see what changed.
 </Tip>
 
-## Additional tools in this build
+## Additional tools
 
 - [**File → Export → Costume to FBX...**](/parts/exporting-costumes#export-the-costume-to-fbx) exports the avatar and costume pieces as separate meshes.
 - [**Avatar → Custom Mesh → Import**](/avatar/custom-avatars) imports an OBJ, STL, or compatible FBX body. It is separate from File → Import.
