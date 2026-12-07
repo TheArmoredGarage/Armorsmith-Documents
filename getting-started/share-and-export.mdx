@@ -1,10 +1,10 @@
 ---
-title: "Save, Share, and Export Your Costume"
-sidebarTitle: "10. Save and export"
-description: "Keep an editable project, publish a portable costume, and export fitted geometry to FBX."
+title: "Save, share, and export your costume"
+sidebarTitle: "10. Save, share, and export"
+description: "Save your working costume, share an online Viewer preview, publish a portable file, or export models."
 ---
 
-Keep your editable fitting work and choose an output suited to the next task. Use a costume bundle for an editable handoff or an FBX model for another 3D application.
+Keep your editable fitting work and choose the right kind of output. Use **Share Costume** for an online preview, **Publish Costume** for a portable file another Armorsmith user can open, or **Costume to FBX** for another 3D application.
 
 ## Before you start
 
@@ -19,16 +19,24 @@ Open a saved costume containing an avatar and at least one model workspace. Thes
 
 **Check:** You know which file is your working costume. Saving an `.avatar` separately is useful for reusing the body, but it does not replace saving the costume's fitted parts.
 
-## 2. Publish one file for sharing
+## 2. Share an online preview
+
+Choose **File → Share Costume...** to prepare a preview for the online Viewer. Sign in to your account first, then enter a title, choose which costume details to show, and publish.
+
+Use **Copy Link** to send the Viewer link to someone else. The Viewer uses an optimized display package, not the complete editable costume. Pattern previews are **watermarked by default**, and you can choose to hide them under Advanced Settings. See [Share Costume](/online/share-costume) for the full procedure and privacy options.
+
+This is different from **Publish Costume**, which creates an offline `.costume` bundle.
+
+## 3. Publish one file for sharing
 
 1. Choose **File → Publish Costume**.
 2. Choose a different filename, such as `First costume shared.costume`, and save it.
 3. Keep using **File → Save** for later changes to your working costume. Publishing leaves that working file open and does not mark unsaved edits as saved.
 4. To check the published copy, first save your work, then use **File → Open** to open the published `.costume`. A recipient needs a build that supports this format.
 
-Publishing bundles required assets and linked original sources. Password restrictions remain in place. When you save an opened bundle, **Save As** creates an editable costume and companion folder. This build's enabled features do not provide a mobile-viewer scene.
+Publishing bundles required assets and linked original sources. Password restrictions remain in place. When you save an opened bundle, **Save As** creates an editable costume and companion folder. A published `.costume` file is an offline handoff; it does not create a hosted Viewer link.
 
-## 3. Export model geometry to FBX
+## 4. Export model geometry to FBX
 
 1. Reopen the working costume if necessary. Review its avatar and fitted parts.
 2. Remove unwanted spare workspaces from a separate export copy if you do not want their models included. Unattached workspaces are also exported under **Unattached Pieces**.
@@ -37,6 +45,6 @@ Publishing bundles required assets and linked original sources. Password restric
 
 An FBX is a model export. Keep the editable costume for Armorsmith's fitting and pattern work; do not assume the FBX is an animated rig.
 
-**Result:** You have a saved working costume and can create an editable bundle or FBX export for the next task.
+**Result:** You have a saved working costume and can share an online preview, create a portable costume bundle, or export FBX for the next task.
 
 For full settings and restrictions, see [costume exports](/parts/exporting-costumes) and [costume files](/interface/costume-files). Return to [the first project tutorial](/getting-started/first-costume) when starting another build.
