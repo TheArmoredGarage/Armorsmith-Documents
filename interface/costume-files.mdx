@@ -4,13 +4,9 @@ sidebarTitle: "Costume Files"
 description: "Understand .costume files, shared assets, workspace folders, legacy .armor saves, and published costume bundles."
 ---
 
-<Info>
-These instructions are for **Armorsmith Designer 2.1.1.0**. Earlier versions, including 2.1.0.10, can show different panels and labels.
-</Info>
-
 A costume contains your shared assets and your workspaces. The new `.costume` format saves those pieces as separate files in a companion folder. You keep opening and saving the costume through Armorsmith; the application manages the files inside that folder.
 
-Use the editable format while you work. Use **Publish Costume** when you want a single file to send to someone else.
+Use the editable format while you work. Use **Publish Costume** when you want a single file to send to someone else. To show a costume online without sending an editable file, use [**Share Costume**](/online/share-costume) instead.
 
 The format is openly documented. For field definitions, schemas, integrity checks, ZIP packaging, and examples for independent tools, see the [open format reference](/interface/costume-format-reference).
 
@@ -115,6 +111,8 @@ Publishing leaves your working costume open at its current location. It does not
 
 Publishing preserves costume password restrictions. Sending a bundle does not remove its save or export locks.
 
+**Publish Costume** is distinct from [**File → Share Costume...**](/online/share-costume). The latter creates an optimized online Viewer package with a shareable link, optional creator attribution, and watermarked pattern previews by default.
+
 ## Work on a costume as a team
 
 Separate workspace and asset files make it easier to keep a costume in a shared folder or version control. Your team can organize work around its workspaces and reusable models.
@@ -131,7 +129,7 @@ If someone else saves the costume after you open it, Armorsmith can refuse to ov
 
 The model import dialog lets you choose **Include in costume** or **Link to original file**. Linked models keep a saved level-of-detail representation for loading; full detail comes from the original source when required. Keep that source unchanged and available.
 
-Use **Publish Costume** to bundle the required source files for a handoff. This build does not add a mobile-viewer scene to the published bundle. See [linked model files](/parts/linked-files) for import choices and missing-file recovery, and [mesh level of detail](/interface/mesh-level-of-detail) for viewport display behavior.
+Use **Publish Costume** to bundle the required source files for a handoff. The published file is an offline bundle and does not create an online Viewer link. See [linked model files](/parts/linked-files) for import choices and missing-file recovery, and [mesh level of detail](/interface/mesh-level-of-detail) for viewport display behavior.
 
 ## Troubleshoot a costume file
 
