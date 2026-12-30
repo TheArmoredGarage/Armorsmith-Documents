@@ -116,6 +116,12 @@
             ]
           },
           {
+            "group": "3D printing",
+            "pages": [
+              "3d-printing/overview"
+            ]
+          },
+          {
             "group": "Painting",
             "pages": [
               "painting/paint-materials",
