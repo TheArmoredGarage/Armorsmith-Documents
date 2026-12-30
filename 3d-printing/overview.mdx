@@ -18,6 +18,10 @@ The 3D Printing tab turns a costume piece into parts that fit your printer. You 
 
 To print an STL, OBJ or 3MF file that you downloaded, import it into a workspace first. The 3D Printing tab always works with the workspaces in your costume.
 
+![The 3D Printing tab with two helmets cut into parts and placed on their beds.](/images/3d-printing/workspace-overview.jpg)
+
+*The 3D Printing tab with two helmets cut into parts and placed on their beds.*
+
 ## Find your way around
 
 ### The toolbar
@@ -39,11 +43,19 @@ Each button holds a group of related tools. Click the button to use the last too
 | Export | Slicer File, Bambu Studio, Part Files |
 | View | Show Assembled, Selected Parts Only, Strength Regions, Spread parts apart, Zoom To All, Zoom To Selected, Camera |
 
+![The toolbar with the Cut tools open.](/images/3d-printing/toolbar-cut-tools.jpg)
+
+*The toolbar with the Cut tools open.*
+
 ### Browse, Edit and Inspect
 
 - **Browse** shows what you are printing. It has the Workspaces, Print Setup and Parts pages.
 - **Edit** shows the settings of the tool you are using.
 - **Inspect** shows details of whatever is selected. Double-click a part, a piece or a bed to open it.
+
+![Browse on the Parts page, Edit with a tool open, and Inspect with a part selected.](/images/3d-printing/browse-edit-inspect.jpg)
+
+*Browse on the Parts page, Edit with a tool open, and Inspect with a part selected.*
 
 ### How the tools work
 
@@ -68,6 +80,10 @@ Lengths on the tool pages follow the unit you chose for Armorsmith, millimeters 
 - **View → Spread parts apart** pulls the parts away from each other in the assembled view.
 - **View → Selected Parts Only** hides everything that is not selected.
 - **View → Camera** has front, back, left, right, top and bottom views.
+
+![Left: the parts spread apart. Right: the same piece on the beds.](/images/3d-printing/assembled-and-bed-views.jpg)
+
+*Left: the parts spread apart. Right: the same piece on the beds.*
 
 ### Keyboard and mouse
 
@@ -103,6 +119,10 @@ When you select a workspace that is not in a setup, it gets a setup of its own. 
 
 To add a workspace to the setup you had open before, select it on the Workspaces page and click **Add To Setup**.
 
+![A print setup with two pieces.](/images/3d-printing/print-setup.jpg)
+
+*A print setup with two pieces.*
+
 ### Work with parts
 
 The **Parts** page lists every part in the setup. Choose **By bed**, **By piece** or **By group**, or type in the search box. Orange words say why a part is not on a bed. Click a heading to select everything under it.
@@ -131,6 +151,10 @@ Your cuts and parts stay as they are, and the Print Setup page offers **Update**
 
 Crossing faces have no Fix button. Slicers often manage them, so look at the sliced layers there. The colors go away when you close the page or change the model.
 
+![Print Check lists detected problems and shows a Fix button where available.](/images/3d-printing/print-check.jpg)
+
+*Print Check lists detected problems and shows a Fix button where available.*
+
 ### Repair
 
 **Check → Repair** joins loose edges, closes small holes and cracks, and fixes faces that point the wrong way. The view highlights the repaired areas before you click **Repair**.
@@ -148,6 +172,10 @@ Crossing faces have no Fix button. Slicers often manage them, so look at the sli
 
 Under Advanced, **Largest change** limits how far the surface can move. A very detailed model can keep more triangles than you asked for because of this limit.
 
+![Drag the line to compare the model before and after.](/images/3d-printing/simplify-comparison.jpg)
+
+*Drag the line to compare the model before and after.*
+
 ## Change the shape
 
 Use Scale, Offset Surface and Smooth before you cut a piece. They would spoil the fit of joints, so they are not available on parts that have them. Use **Undo Cut** first if you need them.
@@ -161,9 +189,17 @@ Use Scale, Offset Surface and Smooth before you cut a piece. They would spoil th
 
 Walls and holes change size with the model.
 
+![Drag an arrow at the corner of the box, or type a size.](/images/3d-printing/scale.jpg)
+
+*Drag an arrow at the corner of the box, or type a size.*
+
 ### Hollow
 
 **Shape → Hollow** empties the inside and keeps a wall. The outside does not change. Set the **Wall thickness** (2 mm to start with), wait for the preview and click **Hollow**. The page shows how much material you save.
+
+![A hollow helmet cut in two.](/images/3d-printing/hollow.jpg)
+
+*A hollow helmet cut in two.*
 
 ### Drain Hole
 
@@ -194,6 +230,10 @@ The distance is not a wall thickness. A thin wall changes on both sides, so addi
 
 Set the size and rotation, check both sides of the preview, and click **Reinforce**. You can change a pad later in Inspect. You cannot change a patch or ribs later, but Undo removes them. If a patch or ribs are refused on a detailed or sharply curved surface, make them smaller or pick a smoother spot. To see the inside of a part, turn on View → Selected Parts Only and turn the view.
 
+![A patch on the inside of a hollow part. The outline shows its size.](/images/3d-printing/reinforce-patch.jpg)
+
+*A patch on the inside of a hollow part. The outline shows its size.*
+
 ### Smooth
 
 **Shape → Smooth** softens a rough surface, such as a scan. Under **Area**, choose where to smooth:
@@ -203,6 +243,10 @@ Set the size and rotation, check both sides of the preview, and click **Reinforc
 - **Where I paint** smooths what you paint with the left mouse button. Green shows the painted area. **Erase** takes paint away and **Clear Paint** starts again.
 
 Set the **Strength** and the number of **Passes**. More passes smooth larger bumps. If the page says that smoothing would damage the surface, use fewer passes or less strength, or keep away from sharp panel lines. Under Advanced, **Protected edges** keeps sharp edges as they are. Click **Smooth** to keep the result.
+
+![Green shows the painted area.](/images/3d-printing/smooth-paint.jpg)
+
+*Green shows the painted area.*
 
 ### Combine
 
@@ -242,6 +286,10 @@ Choose **Cut → Fit To Printer**. The page shows the bed it cuts for, which is 
 3. To line the cut up with a face, click **Snap To Face** and then the face. If the face is on the outside of the model, drag the arrow to move the cut further in.
 4. Choose the joints, then click **Cut Piece**.
 
+![Drag the arrow to move the cut, or a ring to tilt it.](/images/3d-printing/plane-cut.jpg)
+
+*Drag the arrow to move the cut, or a ring to tilt it.*
+
 ### Seam Cut
 
 1. Choose **Cut → Seam Cut**.
@@ -251,6 +299,10 @@ Choose **Cut → Fit To Printer**. The page shows the bed it cuts for, which is 
 5. Click **Cut Piece**.
 
 Thin lines show where the cut carries on past both ends of the seam. The cut always goes through the whole model. A line that would cross itself turns red and cannot be cut.
+
+![The selected point is orange. Drag its arrows to move it.](/images/3d-printing/seam-cut.jpg)
+
+*The selected point is orange. Drag its arrows to move it.*
 
 ### Round Cut
 
@@ -264,6 +316,10 @@ Thin lines show where the cut carries on past both ends of the seam. The cut alw
 ### Find Seams
 
 Choose **Cut → Find Seams**, then set **Seen from** to the side people look from. The best suggestions are at the top of the list. Click one to see it, and click **Use This Cut** to open Plane Cut there. Nothing is cut until you click Cut Piece. This tool is off for models with more than 200,000 triangles, and Simplify can help you get below that.
+
+![Click a suggestion to see it on the model.](/images/3d-printing/find-seams.jpg)
+
+*Click a suggestion to see it on the model.*
 
 ### Separate Solids
 
@@ -287,6 +343,10 @@ Plane Cut, Seam Cut and Fit To Printer can add matching joints that line the par
 
 On a Seam Cut, a wall that is too thin for a tab gets a lap on the inside instead, which you glue or clamp. Dovetails are not available there, because the parts cannot slide in sideways. A seam that doubles back on itself gets no joints.
 
+![The tabs on one part fit the sockets on the other.](/images/3d-printing/matching-joints.jpg)
+
+*The tabs on one part fit the sockets on the other.*
+
 ## Place parts on the beds
 
 ### Bed Setup
@@ -300,6 +360,10 @@ On a Seam Cut, a wall that is too thin for a tab gets a lap on the inside instea
 
 **Add Bed** adds another bed like the one shown. Beds can have different sizes. To change another bed, choose it from the Bed list first. Your changes apply only to the bed you chose.
 
+![Bed Setup with a keep-out area.](/images/3d-printing/bed-setup.jpg)
+
+*Bed Setup with a keep-out area.*
+
 ### Arrange
 
 Choose **Beds → Arrange** and click **Arrange**. The parts of every piece in the setup are spread over as many beds as they need.
@@ -308,6 +372,10 @@ Choose **Beds → Arrange** and click **Arrange**. The parts of every piece in t
 - Parts in different groups or with different filaments go on separate beds.
 - Locked parts stay where they are, unless you turn off **Keep locked parts in place**.
 - A part that does not fit shows in red on a bed of its own, and the page says why. Turn it, cut it or change the bed. You cannot export the beds until it fits, but Part Files still works.
+
+![Parts that do not fit their bed show in red.](/images/3d-printing/arrange-parts.jpg)
+
+*Parts that do not fit their bed show in red.*
 
 ### Move parts
 
@@ -322,6 +390,10 @@ To move several parts together, Ctrl-click them first. They must be parts of the
 - **Rotate Parts → Rotate:** drag a ring or type exact angles. Hold Alt to turn in steps of 90 degrees.
 - **Rotate Parts → Lay Flat:** click the face that goes on the bed, look at the preview, and click **Lay Flat**.
 - **Rotate Parts → Best Orientation:** compares ways to lay the part, best first. Click one to see it, then click **Use This**. It looks at bed contact, overhangs and height, not at how strong the print will be.
+
+![Click a suggestion to see it on the bed. The red parts do not fit their beds.](/images/3d-printing/best-orientation.jpg)
+
+*Click a suggestion to see it on the bed. The red parts do not fit their beds.*
 
 ### Change a part in Inspect
 
@@ -349,6 +421,10 @@ Select a part to see its name, group, filament, bed, position, rotation, joints 
 | Strap Slot | A slot that a strap passes through |
 | Strap Anchor | A raised bridge that a strap loops under |
 | Cable Passage | A passage or channel for a cable |
+
+![The green dot marks the spot you clicked.](/images/3d-printing/hardware-placement.jpg)
+
+*The green dot marks the spot you clicked.*
 
 ### Add several at once
 
@@ -412,6 +488,10 @@ Export is available in a licensed copy of Armorsmith.
 3. Keep the page open until it says **Saved**. Closing it cancels the export.
 
 ### Export to Bambu Studio
+
+![The Bambu Studio page before a project is chosen.](/images/3d-printing/bambu-studio-export.jpg)
+
+*The Bambu Studio page before a project is chosen.*
 
 1. In Bambu Studio, save a project with your printer, filaments and print settings.
 2. In Armorsmith, choose **Export → Bambu Studio**, click **Choose...** and pick that project. Your beds take the size of its printer.
