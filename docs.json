@@ -39,6 +39,14 @@
             ]
           },
           {
+            "group": "Online features",
+            "pages": [
+              "online/creator-profile",
+              "online/share-costume",
+              "online/measurement-requests"
+            ]
+          },
+          {
             "group": "Interface",
             "pages": [
               "interface/overview",

@@ -15,6 +15,7 @@ Use the configured Mintlify MCP tools when available. Otherwise edit this reposi
 - Use exact visible UI labels in bold. Use code formatting for filenames, commands, and source references.
 - Keep implementation details and source-validation notes out of user instructions. Put release review notes under `drafts/`, which is ignored by Mintlify.
 - Preserve existing URLs when changing a title or reorganizing a page. Check inbound fragments when replacing headings.
+- Keep customer-facing documentation evergreen: **do not mention Armorsmith version numbers, release numbers, or dated "this build" banners**. Describe the current supported workflow instead. Internal release review notes can record an exact build for QA without putting it in the published help.
 
 ## Terminology
 
@@ -27,7 +28,7 @@ Use the configured Mintlify MCP tools when available. Otherwise edit this reposi
 
 ## Release boundaries
 
-Keep current-release fixes separate from upcoming-release instructions. Label upcoming version-specific pages and hold their branch until the candidate's controls and behavior are verified. Do not present source-only observations as native application tests.
+Keep released behavior separate from upcoming instructions. Hold unreleased features in a review branch until the controls and behavior are verified against the intended application build; do not publish version-number banners. Do not present source-only observations as native application tests.
 
 The foam workflow was reviewed with creator-supplied application captures for 2.1.1.0 and authorized for publication. Its navigation and seven workflow pages are visible. The unverified surface-details page remains hidden/noindex. Hidden pages remain publicly reachable by URL. Use accepted final captures rather than provisional bug screenshots. Environment Settings is internal to dev builds; do not document it as a customer control.
 
