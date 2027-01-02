@@ -1,0 +1,49 @@
+---
+title: "Add weathering and edge wear"
+description: "Create grime, worn edges, and chipped paint using procedural weathering passes."
+---
+Weathering passes add visual surface effects on top of the base appearance. They do not alter the geometry, foam thickness, or physical strength of the part.
+
+## Add a weathering pass
+
+1. Open Workshop, select a model, and choose **Paint**.
+2. Under **Workbench → Browse → Material Passes**, add a weathering pass and select it.
+3. In Edit, choose an **Effect Type**: **Black Wash** or **Edge Wear**.
+4. Choose a material and use **Apply Selected Material** to give the effect the desired color and finish.
+5. Adjust the effect and review the model from several angles.
+
+## Black Wash
+
+Use a wash to simulate darker grime and shading in recesses.
+
+| Setting | Purpose |
+| --- | --- |
+| Wash Strength | Intensity of the effect. |
+| Bleed Distance | Distance the wash extends, in millimetres. |
+| Patch Size | Size of irregular patches, in millimetres. |
+| Patchiness | Variation in coverage. |
+| Bleed Softness | Soften the transition at the edges of the wash. |
+| Grain Amount / Grain Size | Adjust fine-scale variation and its size. |
+| Edge Wipe | Reduce coverage on exposed edges. |
+
+The additional controls are available under Advanced.
+
+## Edge Wear
+
+Use edge wear to simulate exposed primer, metal, or worn paint.
+
+| Setting | Purpose |
+| --- | --- |
+| Wear Strength | Intensity of the effect. |
+| Relative Width | Relative width of the worn edge. |
+| Width Variation / Width Frequency | Break up the width of the wear along edges. |
+| Chip Size | Size of chips, in millimetres. |
+| Chip Amount | Amount of chipped appearance. |
+
+Start with restrained values and increase them until the wear reads naturally at the scale of the costume.
+
+## Refine and save
+
+Use **Reset to Defaults** to restore the effect settings while keeping its selected material. **Cancel Update** cancels an in-progress update. Adjust pass visibility, opacity, and order in Material Passes to combine wash, wear, decals, and painted details.
+
+Save the costume to keep its material assignments and passes.
