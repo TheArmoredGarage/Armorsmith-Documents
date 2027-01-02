@@ -1,0 +1,58 @@
+---
+title: "Export 3D prints and solve common problems"
+sidebarTitle: "Export and troubleshooting"
+description: "Save print setups, export 3MF or STL files, prepare a Bambu Studio project, and troubleshoot common print-workflow issues."
+---
+
+After the parts are prepared and [arranged on the beds](/3d-printing/beds-and-arrangement), choose an export type that matches your slicer.
+
+## Save and export
+
+Save the costume to save all its print setups. There is no separate print file. Published costumes, library parts and locked costumes leave the print work out.
+
+Export is available in a licensed copy of Armorsmith.
+
+| **Export** | **What you get** | **Choose it when** |
+| --- | --- | --- |
+| Slicer File | A 3MF file for each bed you check | You use any slicer. Only the shapes and their places are saved |
+| Bambu Studio | One project with your printer and filament settings, painted marks and strength regions | You use Bambu Studio |
+| Part Files | An STL file for every part, with an assembly guide | You want to arrange the parts yourself, or a part does not fit a bed |
+
+1. Choose a tool under **Export**. The page says if anything is missing.
+2. Click **Export...** and choose where the files go.
+3. Keep the page open until it says **Saved**. Closing it cancels the export.
+
+### Export to Bambu Studio
+
+![The Bambu Studio page before a project is chosen.](/images/3d-printing/bambu-studio-export.jpg)
+
+*The Bambu Studio page before a project is chosen.*
+
+1. In Bambu Studio, save a project with your printer, filaments and print settings.
+2. In Armorsmith, choose **Export → Bambu Studio**, click **Choose...** and pick that project. Your beds take the size of its printer.
+3. Choose **Beds → Arrange** again if the bed size changed.
+4. Select parts and set their **Filament** in Inspect if you use more than one.
+5. Click **Export...**, then open the project in Bambu Studio and check it before you slice.
+
+### Export in groups
+
+Give parts a **Group** in Inspect, for example Left arm. Then turn on **One folder for each group** on the Part Files page. Only the selected piece is saved this way.
+
+## If something goes wrong
+
+| **What you see** | **What to do** |
+| --- | --- |
+| A tool is gray | Point at it. The tooltip says what to do first. |
+| A tool asks you to click a spot | Click the model again. Changing the model or the view mode clears the spot. |
+| Not a closed solid | Use Check → Repair. If a hole is larger than the limit, raise Largest hole. |
+| Use Undo Cut first | The tool would spoil the joints. Undo the cut, make the change, then cut again. |
+| A part is red | It does not fit its bed. Turn it, cut it or change the bed, then arrange again. |
+| Parts do not fit after Save Beds | Use Beds → Arrange again. |
+| No joints were added | The wall is too thin, or the seam doubles back. Read the Result, then try smaller tabs under Advanced or another cut. |
+| Hardware is refused | Pick a flatter or larger spot, use smaller sizes, or add a pad with Shape → Reinforce first. |
+| The model was not loaded | Click Load Model on the Print Setup page. If there is not enough memory, close other programs or simplify the model. |
+| The model has too many triangles | A model can have up to 12 million. Simplify the workspace first. |
+| Bambu Studio settings do not match | Choose the settings again, or change the bed size in Bed Setup. |
+| A tool or button for export is gray | The costume is locked, or this is the trial version. The tooltip says which. |
+
+Return to the [3D printing quick start](/3d-printing/overview) or the [print setup guide](/3d-printing/print-setups) to prepare another piece.

@@ -1,0 +1,98 @@
+---
+title: "Cut models and create matching joints"
+sidebarTitle: "Cuts and joints"
+description: "Use Fit To Printer, Plane Cut, Seam Cut, Round Cut, Find Seams and Separate Solids; choose matching joints and fit tolerances."
+---
+
+Prepare your model using [Check and repair](/3d-printing/check-and-repair) and [Shape and reinforce](/3d-printing/shaping). Set your [printer bed size](/3d-printing/beds-and-arrangement#bed-setup) before choosing a cut that needs to fit the bed.
+
+## Cut a piece into parts
+
+Every cut works the same way. Choose a tool, look at the preview, and click **Cut Piece**. The **Result** lists the parts, their sizes, the joints and whether each part fits the bed.
+
+To cut a piece another way, change a setting and click Cut Piece again. This replaces the current parts and any changes you made to them. **Undo Cut** makes the piece whole again.
+
+### Which cut to use
+
+| **Tool** | **Use it to** |
+| --- | --- |
+| Fit To Printer | Cut a big piece along a grid, so that every part fits your printer |
+| Plane Cut | Make one flat cut where you want it |
+| Seam Cut | Follow a curve you draw on the model, such as an armor line |
+| Round Cut | Cut a circle through the piece, for example for a plug or a lid |
+| Find Seams | Get suggestions for flat cuts that are hard to see |
+| Separate Solids | Make a part of every solid that is not connected to the others |
+
+### Fit To Printer
+
+Choose **Cut → Fit To Printer**. The page shows the bed it cuts for, which is the first bed in your setup. Click **Bed Setup** on the page to change it. Check how many parts and beds you need, then click **Cut Piece**.
+
+### Plane Cut
+
+1. Choose **Cut → Plane Cut**. An orange outline shows where the cut goes, and the two sides are tinted in different blues.
+2. Drag the arrow to move the cut, or a ring to tilt it. You can also set the **Axis**, **Position** and **Rotation**.
+3. To line the cut up with a face, click **Snap To Face** and then the face. If the face is on the outside of the model, drag the arrow to move the cut further in.
+4. Choose the joints, then click **Cut Piece**.
+
+![Drag the arrow to move the cut, or a ring to tilt it.](/images/3d-printing/plane-cut.jpg)
+
+*Drag the arrow to move the cut, or a ring to tilt it.*
+
+### Seam Cut
+
+1. Choose **Cut → Seam Cut**.
+2. Click points on the model along the seam. A smooth line joins them. Over a rounded piece, start near one bottom edge and finish near the other.
+3. Click the line to add a point in between. Click a point to select it, then drag its arrows to slide it over the surface. Delete removes it.
+4. Use **Tilt** to lean the cut to one side, and **Tilt along seam** to lean it toward one end.
+5. Click **Cut Piece**.
+
+Thin lines show where the cut carries on past both ends of the seam. The cut always goes through the whole model. A line that would cross itself turns red and cannot be cut.
+
+![The selected point is orange. Drag its arrows to move it.](/images/3d-printing/seam-cut.jpg)
+
+*The selected point is orange. Drag its arrows to move it.*
+
+### Round Cut
+
+1. Choose **Cut → Round Cut**. The cut starts in the middle of the model.
+2. Drag the arrows in the middle to move it, a ring to turn it, or the arrow at the edge to change the **Radius**.
+3. Set a **Taper** to make the cut wider along its axis. At 0 it is straight.
+4. Set a **Gap per side** if the inside part has to slide in and out.
+5. Leave **Add keys** on to add round keys that line the two parts up. The parts still need glue or screws.
+6. Click **Cut Piece**.
+
+### Find Seams
+
+Choose **Cut → Find Seams**, then set **Seen from** to the side people look from. The best suggestions are at the top of the list. Click one to see it, and click **Use This Cut** to open Plane Cut there. Nothing is cut until you click Cut Piece. This tool is off for models with more than 200,000 triangles, and Simplify can help you get below that.
+
+![Click a suggestion to see it on the model.](/images/3d-printing/find-seams.jpg)
+
+*Click a suggestion to see it on the model.*
+
+### Separate Solids
+
+Choose **Cut → Separate Solids**. Each solid gets a color and the page says how many it found. Use **Smallest to keep** to leave out tiny pieces, then click **Separate**.
+
+### Joints
+
+Plane Cut, Seam Cut and Fit To Printer can add matching joints that line the parts up. Turn on **Add joints**, then choose the joint, the fit and the number of joints per seam.
+
+| **Joint** | **Good for** |
+| --- | --- |
+| Solid tabs and sockets | Lining parts up for glue |
+| Inner lap for hollow shells | Hollow parts with straight inside edges |
+| Keyed plugs | Parts that must go together one way |
+| Loose dowel pins | Separate pins that you print and fit between two sockets |
+| Snap connectors | Parts that click together. Test them in your material first |
+| Closed dovetail plugs | Parts that lock together. Check that they can slide in |
+| Open-entry dovetails | Parts that slide together from the side |
+
+**Fit** is the gap on each side of a joint: Tight is 0.1 mm, Snug is 0.2 mm and Loose is 0.3 mm. Print a small test to find what suits your printer. **Assembly → Joint Test Pieces** makes one for you. Tab sizes and other details are under Advanced. The default tabs can be too big for the wall of a hollow piece. If the Result says that no tabs were placed, make them smaller, for example 3 mm wide, 2 mm thick and 4 mm deep.
+
+On a Seam Cut, a wall that is too thin for a tab gets a lap on the inside instead, which you glue or clamp. Dovetails are not available there, because the parts cannot slide in sideways. A seam that doubles back on itself gets no joints.
+
+![The tabs on one part fit the sockets on the other.](/images/3d-printing/matching-joints.jpg)
+
+*The tabs on one part fit the sockets on the other.*
+
+Next, [add hardware and markings](/3d-printing/hardware-and-text) or [arrange parts on the beds](/3d-printing/beds-and-arrangement).

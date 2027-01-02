@@ -1,0 +1,27 @@
+---
+title: "Check assembly and add slicer marks"
+sidebarTitle: "Assembly and slicer marks"
+description: "Review rigid assembly fit, find assembly order and guides, and mark supports, seams and strength regions for Bambu Studio."
+---
+
+Review how the cut parts fit together and, when using Bambu Studio, add slicer-specific marks after the shape and cuts are final.
+
+## Check how it goes together
+
+- **Assembly → Check Fit...:** select a part and see whether it can slide into place in a straight line. **Clear Path** removes the green path it leaves in the view.
+- **Assembly → Assembly Order...:** suggests an order for putting the parts together.
+- **Assembly → Assembly Guide...:** lists the parts and joints, and the order if you saved one.
+
+These checks treat the parts as rigid. They do not test how strong the parts are, or whether you can reach a screw.
+
+## Mark parts for Bambu Studio
+
+These tools guide the slicer. Only the Bambu Studio export keeps them. Finish the shape and cut the piece first, because later changes to the shape clear the marks. Then select a part.
+
+- **Slicer Marks → Paint Supports...:** paint where supports should or should not go.
+- **Slicer Marks → Paint Seams...:** paint where the layer seam should or should not go.
+- **Slicer Marks → Strength Regions...:** place a box that asks for more walls or infill in one area, for example around a strap anchor.
+
+Green marks ask for supports or seams, and orange marks avoid them. Turn supports on in Bambu Studio, and check the sliced preview there.
+
+Next, [save and export your print work](/3d-printing/export-and-troubleshooting). For physical fit tests, see [joint tolerances](/3d-printing/cuts-and-joints#joints) and [hardware test pieces](/3d-printing/hardware-and-text#save-sizes-and-test-the-fit).
