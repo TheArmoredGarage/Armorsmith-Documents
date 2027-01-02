@@ -4,10 +4,6 @@ sidebarTitle: "Painting tutorial"
 description: "A beginner painting exercise: fill a model with a base material, brush accents on a second pass, correct mistakes, and save."
 ---
 
-<Info>
-This tutorial is a draft for the **Armorsmith Designer 2.1.2.0** painting release. See the [Paint tool reference](/painting/paint-materials) for every control.
-</Info>
-
 In this exercise, you will give a simple 3D armor part a neutral base color, paint a contrasting accent, and use separate Paint Passes so the details remain easy to edit.
 
 You need a costume with one imported 3D model in a workspace. A helmet, gauntlet, or chest piece with broad visible surfaces is a good practice model.
@@ -21,19 +17,19 @@ You need a costume with one imported 3D model in a workspace. A helmet, gauntlet
 
 **Check:** The model is visible in the 3D side of Workshop. You are editing the source model, not moving an attached copy around the avatar.
 
-## 2. Start Paint Materials
+## 2. Start Paint
 
-1. Click **Paint Materials** in the toolbar above the model.
+1. Click **Paint** in the toolbar above the model.
 2. Find the painting controls under **Workbench → Edit**.
 3. If **Preparing Materials** appears, let it finish before painting.
 4. Open **Browse → Material Passes** and select the first Paint Pass (often **Paint 1**). If the stack has none, choose **Add Pass → Paint Pass**.
 
-**Check:** The selected Paint Pass is visible, and **Brush**, **Erase**, **Eyedropper**, and **Fill** are available in Edit.
+**Check:** The selected Paint Pass is visible, and **Brush**, **Erase**, **Pick**, and **Fill** are available in Edit.
 
 ## 3. Apply a base color with Fill
 
-1. In Edit, under **Material**, choose a neutral **Color** (for example, medium gray).
-2. Set **Finish** to **Satin**, and leave **Metal** off for a nonmetallic painted base.
+1. In **Browse → Materials**, create or choose a neutral material (for example, medium gray).
+2. Inspect the material, set **Finish** to **Satin**, and leave **Metal** off. Return to Edit and select the material for painting.
 3. Choose **Fill**, set **Selection** to **Click**, and select **Model** under **Fill Mode**.
 4. Point at the model and click to apply the base paint.
 5. Orbit around the model and inspect the result.
@@ -49,7 +45,7 @@ You need a costume with one imported 3D model in a workspace. A helmet, gauntlet
 1. Open **Browse → Material Passes** and choose **Add Pass → Paint Pass**.
 2. Rename the new pass to **Accent** by double-clicking its name.
 3. Keep **Accent** selected and visible.
-4. Under **Material**, choose a contrasting paint color. For a painted metallic trim, enable **Metal** and choose an appropriate **Finish**.
+4. Choose a contrasting material in Edit, or create one using [Browse → Materials](/parts/materials). For metallic trim, use a separate material with **Metal** enabled.
 5. Select **Brush**.
 
 The accent pass sits above the base, so you can remove or adjust the accent without painting over the underlying base.
@@ -76,7 +72,7 @@ If you need crisp coverage across a clearly separated section, try **Fill → Su
 
 Erase removes coverage from the active Paint Pass, revealing the base pass underneath. It does not delete mesh geometry.
 
-To reuse an existing paint color and finish, choose **Eyedropper**, click a painted area, and press **Esc** to return to the previous tool.
+To reuse an existing paint color and finish, choose **Pick**, click a painted area, and press **Esc** to return to the previous tool.
 
 ## 7. Adjust the layer and inspect
 
@@ -88,10 +84,10 @@ To reuse an existing paint color and finish, choose **Eyedropper**, click a pain
 
 ## 8. Save your work
 
-Click **Done** to finish the Paint Materials tool, then choose **File → Save** or press **Ctrl+S**. Painting is stored with the source model in the costume, so attached copies of the source share its painted appearance.
+Click **Done** to finish the Paint tool, then choose **File → Save** or press **Ctrl+S**. Painting is stored with the source model in the costume, so attached copies of the source share its painted appearance.
 
 For an extra check, save a test copy, close and reopen it, and inspect the two material passes.
 
-**Result:** You have a painted model with a full base color and a separate editable accent. From here, explore **Decal Pass** and **Weathering Pass** for additional finishing effects after you are comfortable with painting.
+**Result:** You have a painted model with a full base color and a separate editable accent. From here, explore [Decal Pass](/painting/decals) and [Weathering Pass](/painting/weathering) for additional finishing effects after you are comfortable with painting.
 
 If something behaves differently in your build, see [Paint tool troubleshooting](/painting/paint-materials#troubleshooting).
