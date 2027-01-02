@@ -6,24 +6,23 @@ description: "Create closed cut outlines, promote them to foam, and compose form
 
 Start with the shape you want to cut from a flat foam sheet. Promote a closed outline to a foam pattern, set its thickness, and inspect the formed result in Workshop's 3D view. The flat outline stays available for cutting and paper layout.
 
+## Choose how to start
+
+If you already have a 3D model, use [Virtual Foil](/virtual-foil/overview) to generate editable foam patterns and glue connections. To design your own outlines from scratch, follow the workflow below.
+
 ## Start a foam pattern
 
 1. Open Workshop and select or create a workspace.
 2. Use **Create** above the pattern view to draw a line, rectangle, or circle.
 3. Use **Edit Shape** to finish a closed, non-crossing outline.
-4. Right-click the selected outline and choose **Promote To Foam Pattern**.
-5. Click **Edit Foam** above the 3D view. Its controls open in **Workbench → Edit**.
+4. Select the outline and click **Make Foam** above the 3D view.
+5. Click **Shape Foam** above the 3D view. Its controls open in **Workbench → Edit**.
 
 An open path is drawing geometry. Close it and give it a valid area before promoting it to foam.
 
 ## Use Pattern and Layers
 
-![Formed gray chest armor with two orange raised chevrons beside flat outlines and expanded foam layer controls.](/images/foam-layer-stack-2110.png)
-
-*A formed foam stack and its flat cutting outlines share geometry while retaining separate placement.*
-
-
-The **Pattern** tab holds thickness, forming, triangle budget, edge finish, preview color, and placement controls. The **Layers** tab composes smaller patterns over a base. A layer member inherits its base's forming while keeping its own thickness and edge finish.
+**Shape Foam** contains thickness, forming, edge finish, and base material. **Stack** composes raised patterns over a base. Use **Move Foam** and **Rotate Foam** to position pieces. A layer member inherits its base's forming while keeping its own thickness and edge finish.
 
 Use **Done** when you finish the editor. A flat paper-layout move and a formed 3D placement are separate edits.
 
@@ -31,9 +30,10 @@ Use **Done** when you finish the editor. A flat paper-layout move and a formed 3
 
 | Task | Guide |
 | --- | --- |
+| Generate foam patterns from a model | [Virtual Foil](/virtual-foil/overview) |
 | Refine the cut outline | [Draw and edit](/foam-preview/drawing-and-editing) |
 | Set thickness, forming, and costume geometry | [Thickness and forming](/foam-preview/thickness-and-forming) |
-| Compose raised pieces | [Layers and preview colors](/foam-preview/layers-and-materials) |
+| Compose raised pieces | [Layers and materials](/foam-preview/layers-and-materials) |
 | Preview an angle cut or rounded edge | [Edge finish](/foam-preview/edge-style) |
 | Complete an example | [Layered bracer tutorial](/foam-preview/tutorial-layered-bracer) |
 | Recover an invalid or missing preview | [Troubleshooting](/foam-preview/troubleshooting) |
@@ -42,4 +42,4 @@ Use **Done** when you finish the editor. A flat paper-layout move and a formed 3
 
 Forming is a geometric design preview. It does not predict heating, foam stretch, glue behavior, or springback. Test a physical sample, especially for spherical forming.
 
-The **Printable Details** control can appear in the editor, but decorative detail placement is not covered by this guide. Decorative hardware placement is not part of this documented workflow. Foam build sheets and automatic model-derived Create Patterns are also unavailable through their release entry points. Use [ordinary pattern printing](/patterns/printing) for the flat cut outlines and record construction notes separately.
+Use [ordinary pattern printing](/patterns/printing) for the flat cut outlines and record construction notes separately. Use **Explode** and **Part Colors** to inspect the assembly without changing the cutting outlines or assigned materials.

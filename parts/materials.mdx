@@ -1,30 +1,47 @@
 ---
-title: "Set part appearance and preview colors"
+title: "Materials and base appearance"
 sidebarTitle: "Materials"
-description: "Use the selected part\u2019s exposed appearance controls and keep foam preview colors separate from physical stock."
-hidden: true
-noindex: true
+description: "Create reusable costume materials, apply them to foam or models, and use them in paint passes."
 ---
 
-<Info>
-These instructions are for **Armorsmith Designer 2.1.1.0**. Earlier versions, including 2.1.0.10, can show different panels and labels.
-</Info>
+A material defines a color and surface finish. Armorsmith keeps a shared material palette in the costume, so you can use the same finish across several armor pieces without recreating it for every part.
 
-Use contrasting colors to distinguish costume pieces while fitting them. An appearance setting helps you read the design; it does not choose physical foam, paint, or fabric for you.
+## Build a costume palette
 
-## Change a selected part
+1. Open **Workshop**, then **Workbench → Browse → Materials**.
+2. Choose **Presets** for a starting material, or click **New Material** to make one.
+3. Double-click a material to inspect it. Set its **Name**, **Color**, **Finish**, and **Metal**.
+4. Give materials meaningful names, such as Black Foam, Silver Trim, or Red Primer.
+5. Use **Duplicate Material** to make a separate variation without changing the original.
 
-1. Select the intended attachment in Costume or Browse → Attachments.
-2. Open **Workbench → Inspect** and check the selected name.
-3. Use the available color, opacity, and texture-visibility controls for that target.
-4. Inspect the result from several angles and save the costume.
+Changing a shared material updates the places that use it. Duplicate it first when only one piece should look different.
 
-Available controls depend on the selected object. Do not assume a generic shader/material editor is available for every part.
+## Set a base material
 
-## Color a foam assembly
+Select a material in Browse and choose **Set As Base**. Choose the scope deliberately:
 
-Use **Preview Color** in [Edit Foam](/foam-preview/layers-and-materials#set-preview-colors-and-shared-values) for a base or raised piece. Layer-wide color actions and individual overrides have different scopes; check the selected row before applying.
+| Scope | Use it for |
+| --- | --- |
+| **Selected Foam Pieces** | Change the selected foam pieces without changing their cutting outlines. |
+| **Whole Part** | Set the base for the active part. |
+| **Whole Costume** | Apply a common base across the costume. |
+
+You can also drag a material onto an individual foam piece in the 2D or 3D view. The **Base Material** selector in **Shape Foam** or Inspect lets you change a selected piece; the **Stack** tool has a layer-wide selector for raised pieces.
+
+A base material is the appearance beneath paint. It does not specify stock thickness, foam density, or actual paint chemistry.
+
+## Paint with a material
+
+Select the material in Browse and click **Paint With**, or open **Paint** from the Workshop toolbar and choose a material in Edit. Use a Paint Pass for brush and fill work. Decals and weathering are separate passes on top of the base.
+
+See [Paint a model](/painting/paint-materials), [Decals](/painting/decals), and [Weathering](/painting/weathering).
+
+## Change or delete a shared material
+
+Double-click the material to open Inspect and edit its properties. The usage readout helps you understand which parts share it. If you delete a material that is in use, choose another material to replace it. Create a replacement first if no suitable one exists.
+
+Use **Edit → Undo** after an unintended material change. Save the costume to keep the palette and assignments.
 
 ## Check output separately
 
-Colors, textures, and print display options serve different purposes. Inspect the actual pattern/output settings before assuming a viewport appearance will print. Record the real material and finish in construction notes, and save/reopen a test copy before a handoff.
+Materials and **Part Colors** serve different purposes. Part Colors is a temporary display aid for distinguishing shapes and their flat patterns; it does not recolor the base material. Verify paper display, physical stock thickness, and any actual paint or finish separately.

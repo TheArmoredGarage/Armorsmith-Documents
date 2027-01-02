@@ -4,10 +4,6 @@ sidebarTitle: "Draw and edit"
 description: "Create a cut outline, choose Vertex, Segment, or Spline editing, and promote a closed shape to foam."
 ---
 
-<Info>
-These instructions are for **Armorsmith Designer 2.1.1.0**. Earlier versions, including 2.1.0.10, can show different panels and labels.
-</Info>
-
 Draw the flat outline first, then refine it before giving it thickness. A simple bracer or trim panel is easier to edit when it uses only a few corners and curve changes.
 
 ## Create and promote an outline
@@ -16,8 +12,8 @@ Draw the flat outline first, then refine it before giving it thickness. A simple
 2. Open **Create** above the pattern view and choose **Line**, **Rectangle**, or **Circle**.
 3. Complete the shape in the 2D view. For a free outline, place a few anchors and close the path when ready.
 4. Select it and use **Edit Shape** for further changes.
-5. When the outline is closed and encloses a valid area, right-click it and choose **Promote To Foam Pattern**.
-6. Open **Edit Foam** to set thickness and forming.
+5. When the outline is closed and encloses a valid area, select it and click **Make Foam** above the 3D viewport.
+6. Open **Shape Foam** to set thickness and forming.
 
 Creating an outline alone does not make a solid foam piece. Open or self-crossing outlines cannot form a valid solid.
 
@@ -36,7 +32,7 @@ In Workbench Edit, choose the appropriate selection level:
 | **Segment** | A section of the outline between anchors. |
 | **Spline** | The outline as a whole. |
 
-Tools change with the selection level. Select the intended target before applying an operation. **Ctrl** adds to selection. Use **Done** to finish editing.
+For foam, **Edit Points** above the 3D view also lets you edit the outline on the formed piece. Tools change with the selection level. Select the intended target before applying an operation. **Ctrl** adds to selection. Use **Done** to finish editing.
 
 ## Refine anchors and curves
 
@@ -46,7 +42,7 @@ Use **Corner**, **Bezier**, or **Bezier Corner** for the selected vertex. Straig
 
 ## Round or chamfer a flat corner
 
-In updated builds, **Edit Shape → Vertex Tools** offers **Fillet Corner…** and **Chamfer Corner…** for one or more selected corners on the same outline.
+**Edit Shape → Vertex Tools** offers **Fillet Corner…** and **Chamfer Corner…** for one or more selected corners on the same outline.
 
 - **Fillet Corner…** creates a rounded corner from a radius in millimetres.
 - **Chamfer Corner…** cuts across the corner at a distance measured along each adjoining curve.
