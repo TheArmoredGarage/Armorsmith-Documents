@@ -1,26 +1,22 @@
 ---
 title: "Paint materials on a model"
 sidebarTitle: "Paint tool"
-description: "Paint color and surface finishes in Workshop using Brush, Fill, Erase, and Eyedropper, and organize changes in material passes."
+description: "Paint color and surface finishes in Workshop using Brush, Fill, Erase, and Pick, and organize changes in material passes."
 ---
 
-<Info>
-This page is being prepared for the **Armorsmith Designer 2.1.2.0** painting release. The final feature set and exact build still require release review. Older versions may not have these controls.
-</Info>
-
-Use **Paint Materials** to add color and a surface finish directly to a 3D model. This is different from **Paint Islands**, which assigns model faces to pattern islands rather than coloring them.
+Use **Paint** to add color and a surface finish directly to a 3D model. This is different from **Paint Islands**, which assigns model faces to pattern islands rather than coloring them.
 
 Painting belongs to the source model in its workspace, so attached copies of that source use the same painting. Save the **costume** to keep your changes.
 
-![Workshop showing an unpainted helmet with Paint Materials open in the Workbench Edit panel, Brush mode selected, and material controls visible.](/images/paint-brush-2120.png)
+![Workshop showing an unpainted helmet with Paint open in the Workbench Edit panel, Brush mode selected, and material controls visible.](/images/paint-brush-2120.png)
 
-*Paint Materials opens in Workbench Edit while you work on the source model in Workshop.*
+*Paint opens in Workbench Edit while you work on the source model in Workshop.*
 
 ## Start painting
 
 1. Open a costume with an imported 3D model. In **Workshop**, select its workspace under **Workbench → Browse → Workspaces**.
-2. Click **Paint Materials** above the 3D model view. Its controls open in **Workbench → Edit**.
-3. Allow **Preparing Materials** to finish if the model has not been prepared for painting. If preparation fails, read the status in Edit and use **Retry Paint Preparation** after resolving the issue.
+2. Click **Paint** above the 3D model view. Its controls open in **Workbench → Edit**.
+3. Allow **Preparing Materials** to finish if the model has not been prepared for painting. If preparation fails, read the status in Edit and use **Try Again** after resolving the issue.
 4. Open **Browse → Material Passes**. A newly prepared model can start with a **Paint 1** pass. If you need a new pass, choose **Add Pass → Paint Pass**.
 5. Select the **Paint Pass** you want to change. Its painting tools appear in **Edit**.
 
@@ -32,7 +28,7 @@ A pass must be visible to paint on it. If you cannot paint, check that you have 
 | --- | --- |
 | **Brush** | Paint strokes over the model with the selected color and finish. |
 | **Erase** | Remove coverage from the selected Paint Pass to reveal passes underneath. It does not erase the model geometry. |
-| **Eyedropper** | Pick the color, finish, and metal setting from a painted point on the model. Press **Esc** to return to the previous tool. |
+| **Pick** | Pick the color, finish, and metal setting from a painted point on the model. Press **Esc** to return to the previous tool. |
 | **Fill** | Apply paint to a triangle, connected surface, whole part, UV island, or model, according to the fill settings. |
 
 For most first-time painting, use **Fill → Model** to establish a base color, then add a second Paint Pass for brush-painted detail. The **Done** button in Workbench finishes the active painting tool when you are ready.
@@ -41,17 +37,19 @@ For most first-time painting, use **Fill → Model** to establish a base color, 
 
 | Setting | What it changes |
 | --- | --- |
-| **Size** | Brush diameter, shown in millimetres. Press **[** or **]** to adjust the size while painting. |
+| **Size** | Brush diameter, shown in millimetres. Press **[** or **]** to adjust the size while painting, or hold Ctrl and drag horizontally with the right mouse button. |
 | **Flow** | How much pigment each brush dab deposits. Lower flow builds color gradually as dabs overlap. |
 | **Stroke Opacity** | Maximum coverage for one stroke. A new stroke can add further coverage. |
 | **Spacing** | Distance between dabs, as a percentage of brush diameter. Lower values give a more continuous stroke. |
+| **Density** | Controls stamp density; 0 adds no paint and 100 retains the original stamp pattern. |
+| **Sharpness** | Controls edge hardness; 50 retains the original stamp. |
 | **Brush** | The selected brush stamp or shape. The preview shows its appearance. |
 
 Expand **Advanced** for additional settings:
 
 | Setting | What it changes |
 | --- | --- |
-| **Rotation** | Angle of the selected brush stamp. |
+| **Rotation** | Angle of the selected brush stamp. Hold Ctrl and drag vertically with the left mouse button to adjust it. |
 | **Rotation Jitter** | Random variation in stamp angle. |
 | **Scatter** | Random position offset, measured as a percentage of brush size. |
 | **Scale Jitter** | Random size variation between dabs. |
@@ -66,13 +64,9 @@ Start with low **Flow**, moderate **Stroke Opacity**, and a simple brush. Add sc
 
 ## Set the paint color and finish
 
-Under **Material** in Edit:
+Choose a material swatch in Edit or select a material from **Browse → Materials**. Recent materials make it easy to reuse finishes. To create or change color, finish, or metallic response, use the [costume material palette](/parts/materials). A shared material edit affects the places using that material.
 
-- **Color** opens the paint color picker.
-- **Finish** chooses **Matte**, **Satin**, **Semi-Gloss**, or **Gloss**.
-- **Metal** changes the paint's surface response to metallic.
-
-These are appearance settings for the model. They do not specify real-world paint or foam stock.
+These are appearance settings for the model, not specifications for real-world foam or paint.
 
 ## Fill an area
 
@@ -94,7 +88,7 @@ Select **Fill** in Edit, then choose **Selection** and **Fill Mode**. For exampl
 **Edge Threshold** (0–180°) controls where a Surface fill stops at bends between neighboring faces. Lower values stop at smaller bends; higher values can reach farther around curved forms.
 
 - Choose **Click** to fill a region you point at.
-- Choose **Drag Box** to fill from a box selection in the viewport. Under **Hit Testing**, **Visible Faces Only** limits which faces can be included, and **Box Includes** controls **Any Overlap** versus **Center Inside**.
+- Choose **Drag Box** to fill from a box selection in the viewport. Under **Box Selection**, **Visible Faces Only** limits which faces can be included, and **Box Includes** controls **Any Overlap** versus **Center Inside**.
 
 Preview the highlighted area before committing a fill. If you cover too much, undo the fill or remove coverage on that Paint Pass with Erase.
 
@@ -119,11 +113,7 @@ Double-click a pass name or press **F2** to rename it. **Blend** currently suppo
 
 **Decal Pass** is for placed stamps or decals. **Weathering Pass** is for procedural effects such as **Edge Wear** and **Black Wash**; those controls differ from the direct paint modes described here.
 
-When you select a Weathering Pass, its effect settings appear under **Workbench → Edit**. In **Black Wash**, the visible controls include **Wash Strength**, **Bleed Distance**, **Patch Size**, and **Patchiness**, along with the effect's **Material** color and finish. The **Apply Selected Material** button applies the chosen material, while **Show Coverage Preview** helps examine the effect mask. We will expand the weathering walkthrough in a later documentation pass.
-
-![Blue helmet with the Black Wash Weathering Pass selected; effect strength, bleed, patch, and material controls are displayed in Workbench Edit.](/images/paint-weathering-2120.png)
-
-*Weathering Pass settings appear in Edit when the pass is selected in Browse.*
+See [Decals](/painting/decals) for image placement and [Weathering](/painting/weathering) for the full effect controls.
 
 ## Save and check your result
 
@@ -137,8 +127,8 @@ When you select a Weathering Pass, its effect settings appear under **Workbench 
 
 | Symptom | What to check |
 | --- | --- |
-| No painting controls | Select a workspace in Workshop and use **Paint Materials**, not **Paint Islands**. |
-| Painting has not started | Wait for **Preparing Materials**; check Edit status and **Retry Paint Preparation** if it fails. |
+| No painting controls | Select a workspace in Workshop and use **Paint**, not **Paint Islands**. |
+| Painting has not started | Wait for **Preparing Materials**; check Edit status and **Try Again** if it fails. |
 | A stroke changes nothing | Select a visible **Paint Pass** and check pass **Opacity**, brush **Flow**, and **Stroke Opacity**. |
 | Fill reaches too far | Change **Fill Mode** or lower **Edge Threshold** for Surface fills. |
 | Paint appears on hidden geometry behind the front surface | Use **Precise Visibility** for complex overlapping meshes. |
