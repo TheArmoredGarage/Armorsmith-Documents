@@ -1,0 +1,91 @@
+---
+title: "Shape and reinforce printable models"
+sidebarTitle: "Shape and reinforce"
+description: "Scale, hollow, drain, thicken, offset, reinforce, smooth and combine 3D-printing geometry."
+---
+
+Use the **Shape** menu in the 3D Printing workspace to prepare the model before creating its final cuts and joints.
+
+## Change the shape
+
+Use Scale, Offset Surface and Smooth before you cut a piece. They would spoil the fit of joints, so they are not available on parts that have them. Use **Undo Cut** first if you need them.
+
+### Scale
+
+1. Choose **Shape → Scale**.
+2. Drag an arrow at the corner of the box, or type a percentage or a size. **Keep proportions** changes all sides together.
+3. If your material shrinks as it cools, set a **Shrinkage allowance**. The print is made that much larger.
+4. Check the new size and whether it fits the bed, then click **Scale**.
+
+Walls and holes change size with the model.
+
+![Drag an arrow at the corner of the box, or type a size.](/images/3d-printing/scale.jpg)
+
+*Drag an arrow at the corner of the box, or type a size.*
+
+### Hollow
+
+**Shape → Hollow** empties the inside and keeps a wall. The outside does not change. Set the **Wall thickness** (2 mm to start with), wait for the preview and click **Hollow**. The page shows how much material you save.
+
+![A hollow helmet cut in two.](/images/3d-printing/hollow.jpg)
+
+*A hollow helmet cut in two.*
+
+### Drain Hole
+
+**Shape → Drain Hole** lets resin or powder out of a hollow model. Click where the hole goes and drag to move it. Set the **Diameter** (6 mm to start with) and a **Depth** that reaches through the wall into the hollow. Click **Add Hole**.
+
+### Thicken Area
+
+**Shape → Thicken Area** adds a flat pad of material around one spot. Click the spot, set the **Width**, **Length**, **Added thickness** and **Rotation**, and click **Thicken**.
+
+### Offset Surface
+
+**Shape → Offset Surface** grows or shrinks the whole surface. Set the **Distance** (0.5 mm to start with) and choose a **Result**:
+
+- **Add material** makes the solid larger on every surface, so holes and gaps get smaller.
+- **Remove material** makes it smaller, so holes and gaps get larger.
+- **Outside shell only** keeps just the new layer on the outside.
+- **Inside shell only** keeps just a layer inside the original surface.
+
+The distance is not a wall thickness. A thin wall changes on both sides, so adding 0.4 mm makes it about 0.8 mm thicker.
+
+### Reinforce
+
+**Shape → Reinforce** adds material where you click, inside or outside the armor. Choose a **Type**:
+
+- **Pad** is flat, for example under a mount.
+- **Patch** follows the curve of the surface.
+- **Ribs** are strips that follow the surface. Set how many, how wide and how far apart.
+
+Set the size and rotation, check both sides of the preview, and click **Reinforce**. You can change a pad later in Inspect. You cannot change a patch or ribs later, but Undo removes them. If a patch or ribs are refused on a detailed or sharply curved surface, make them smaller or pick a smoother spot. To see the inside of a part, turn on View → Selected Parts Only and turn the view.
+
+![A patch on the inside of a hollow part. The outline shows its size.](/images/3d-printing/reinforce-patch.jpg)
+
+*A patch on the inside of a hollow part. The outline shows its size.*
+
+### Smooth
+
+**Shape → Smooth** softens a rough surface, such as a scan. Under **Area**, choose where to smooth:
+
+- **Everywhere** smooths the whole model. Drag the line in the view to compare before and after.
+- **Around one spot** smooths the area around a point you click. Set its **Radius**.
+- **Where I paint** smooths what you paint with the left mouse button. Green shows the painted area. **Erase** takes paint away and **Clear Paint** starts again.
+
+Set the **Strength** and the number of **Passes**. More passes smooth larger bumps. If the page says that smoothing would damage the surface, use fewer passes or less strength, or keep away from sharp panel lines. Under Advanced, **Protected edges** keeps sharp edges as they are. Click **Smooth** to keep the result.
+
+![Green shows the painted area.](/images/3d-printing/smooth-paint.jpg)
+
+*Green shows the painted area.*
+
+### Combine
+
+1. Choose **Shape → Combine**.
+2. Choose **Join** to make one solid of two models, or **Subtract** to cut the other shape out of this one.
+3. Choose the other **Workspace**. Its model shows where it is in the costume.
+4. Drag the arrows or type a **Position** to move it. **Center On Piece** brings the two together. They must overlap.
+5. Click **Combine**.
+
+The other workspace does not change. You can move the other model here, but not rotate it.
+
+After shaping, [check the model](/3d-printing/check-and-repair) again and [create cuts and joints](/3d-printing/cuts-and-joints).

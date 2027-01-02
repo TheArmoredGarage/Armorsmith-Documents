@@ -1,0 +1,61 @@
+---
+title: "Set up printer beds and arrange parts"
+sidebarTitle: "Beds and arrangement"
+description: "Configure printer dimensions, keep-out areas and spacing; arrange, move, duplicate, mirror and orient printable parts."
+---
+
+Configure the printer you intend to use before cutting a large model. Arrange and orient the final parts after cutting and adding hardware.
+
+## Place parts on the beds
+
+### Bed Setup
+
+1. Choose **Beds → Bed Setup**.
+2. Choose a saved **Printer**, or type a name and set the **Width**, **Depth** and **Height**. **Save Printer** keeps it on this computer for all your costumes.
+3. Set the **Margin** to keep the edges of the bed free, and the **Spacing** for the smallest gap between parts.
+4. If you print with a brim, set the **Brim room**. This only leaves space. You turn the brim on in your slicer.
+5. Click **Add Keep-Out** for an area where nothing can go, such as a clip. Drag it into place and drag a corner to resize it.
+6. Click **Save Beds**.
+
+**Add Bed** adds another bed like the one shown. Beds can have different sizes. To change another bed, choose it from the Bed list first. Your changes apply only to the bed you chose.
+
+![Bed Setup with a keep-out area.](/images/3d-printing/bed-setup.jpg)
+
+*Bed Setup with a keep-out area.*
+
+### Arrange
+
+Choose **Beds → Arrange** and click **Arrange**. The parts of every piece in the setup are spread over as many beds as they need.
+
+- **Quick** keeps a box around every part free. **Tight** fits parts into the gaps of others and takes longer.
+- Parts in different groups or with different filaments go on separate beds.
+- Locked parts stay where they are, unless you turn off **Keep locked parts in place**.
+- A part that does not fit shows in red on a bed of its own, and the page says why. Turn it, cut it or change the bed. You cannot export the beds until it fits, but Part Files still works.
+
+![Parts that do not fit their bed show in red.](/images/3d-printing/arrange-parts.jpg)
+
+*Parts that do not fit their bed show in red.*
+
+### Move parts
+
+Choose **Move Parts → Move** and drag a part across its bed or onto another one. Let go when the outline is green. Red means something is in the way, and the page says what. You can also choose the bed and type the position, or click **Center On Bed**.
+
+To move several parts together, Ctrl-click them first. They must be parts of the same piece, on the same bed and not locked.
+
+**Duplicate** adds a copy of the selected part. **Mirror Copy** adds a mirrored one, such as for the other hand.
+
+### Turn parts
+
+- **Rotate Parts → Rotate:** drag a ring or type exact angles. Hold Alt to turn in steps of 90 degrees.
+- **Rotate Parts → Lay Flat:** click the face that goes on the bed, look at the preview, and click **Lay Flat**.
+- **Rotate Parts → Best Orientation:** compares ways to lay the part, best first. Click one to see it, then click **Use This**. It looks at bed contact, overhangs and height, not at how strong the print will be.
+
+![Click a suggestion to see it on the bed. The red parts do not fit their beds.](/images/3d-printing/best-orientation.jpg)
+
+*Click a suggestion to see it on the bed. The red parts do not fit their beds.*
+
+### Change a part in Inspect
+
+Select a part to see its name, group, filament, bed, position, rotation, joints and hardware in Inspect. Turn on **Lock placement** to keep it where it is. With several parts selected, a change applies to all of them, and values that differ show as **Mixed**. For a cut piece, **Edit** opens the cut tool again with the settings that made the cut.
+
+Next, [check assembly and add slicer marks](/3d-printing/assembly-and-slicer-marks), then [save and export](/3d-printing/export-and-troubleshooting).

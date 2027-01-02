@@ -1,0 +1,41 @@
+---
+title: "Manage 3D print setups and parts"
+sidebarTitle: "Print setups and parts"
+description: "Create and duplicate print setups, organize pieces and parts, and update a setup when its source model changes."
+---
+
+Select the workspace you want to print in the **3D Printing** tab. A print setup keeps the print-specific work separate from your original costume model. Start with the [quick start and workspace reference](/3d-printing/overview) if you are new to this view.
+
+## Print setups, pieces and parts
+
+- A **piece** is a workspace from your costume.
+- A **part** is what you get when you cut a piece. A piece that is not cut prints as one part.
+- A **print setup** holds the pieces you print together, with their cuts and beds. Each setup keeps its own cuts, so you can have one for a large filament printer and another for a small resin printer.
+
+### Work with print setups
+
+When you select a workspace that is not in a setup, it gets a setup of its own. That setup is kept once you change something in it. On the **Print Setup** page in Browse you can:
+
+- Choose another setup from the list. Only the open setup is loaded, and switching away from a saved setup clears its undo steps.
+- Click **New...** and choose a name and the pieces to print together. Ctrl-click or Shift-click selects several.
+- Click **Duplicate** to copy a setup with its cuts and beds, for example for another printer.
+- Click **Rename...** or **Delete...**. Deleting a setup removes its cut parts and beds and cannot be undone. The models in your costume stay as they are.
+- Click **Add Pieces...** or **Remove Piece**. Removing a piece also removes its cuts and edits in this setup, and cannot be undone.
+
+To add a workspace to the setup you had open before, select it on the Workspaces page and click **Add To Setup**.
+
+![A print setup with two pieces.](/images/3d-printing/print-setup.jpg)
+
+*A print setup with two pieces.*
+
+### Work with parts
+
+The **Parts** page lists every part in the setup. Choose **By bed**, **By piece** or **By group**, or type in the search box. Orange words say why a part is not on a bed. Click a heading to select everything under it.
+
+Use the buttons below the list, or right-click, to rename, hide, lock, duplicate or delete the selected parts. A hidden part is still arranged, exported and printed. A locked part keeps its place when you arrange.
+
+### If you change the model later
+
+Your cuts and parts stay as they are, and the Print Setup page offers **Update**. Update starts the piece over with the new model. It removes the print parts and edits of that piece in this setup, and cannot be undone. If you have not made any print changes yet, the piece reloads by itself.
+
+For the physical printer size, margins and keep-out areas, use [Bed Setup](/3d-printing/beds-and-arrangement#bed-setup). Then [check the model](/3d-printing/check-and-repair) before changing its shape.

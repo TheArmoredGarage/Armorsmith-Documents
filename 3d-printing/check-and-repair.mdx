@@ -1,0 +1,52 @@
+---
+title: "Check, repair and simplify models"
+sidebarTitle: "Check and repair"
+description: "Use Print Check to identify thin walls, overhangs and surface faults; repair or simplify a model before cutting."
+---
+
+Before cutting a model into printable parts, check the full-resolution geometry in your [print setup](/3d-printing/print-setups).
+
+## Check and fix the model
+
+### Print Check
+
+1. Choose **Check → Print Check**. It checks the selected part, or the whole piece if it is not cut.
+2. Set the **Minimum wall**. It starts at 1 mm, and most printers need at least two lines of plastic.
+3. Set the **Overhang angle**. It starts at 45°, which most printers can manage.
+4. Click **Check**. The page lists the problems and the model shows them in color. Point at a color to see what it is.
+5. Click **Fix** beside a problem to open the tool that helps with it.
+
+| **Color** | **Meaning** |
+| --- | --- |
+| Red | Holes and other faults in the surface, and faces that cross each other |
+| Pink | Walls thinner than the minimum |
+| Amber | Overhangs that need supports or another way to lie |
+
+Crossing faces have no Fix button. Slicers often manage them, so look at the sliced layers there. The colors go away when you close the page or change the model.
+
+![Print Check lists detected problems and shows a Fix button where available.](/images/3d-printing/print-check.jpg)
+
+*Print Check lists detected problems and shows a Fix button where available.*
+
+### Repair
+
+**Check → Repair** joins loose edges, closes small holes and cracks, and fixes faces that point the wrong way. The view highlights the repaired areas before you click **Repair**.
+
+- **Weld distance** joins points closer together than this. It starts at 0.01 mm.
+- **Largest hole** sets the size of the flat holes it closes. It starts at 10 mm. At 0, holes and cracks stay open.
+
+### Simplify
+
+**Check → Simplify** uses fewer triangles and keeps the shape, which makes a heavy model faster to work with. Simplify a piece before you cut it, so that its joints still fit.
+
+1. Set the **Reduction**, which is how much of the triangles to remove. It starts at 50%.
+2. Drag the line in the view to compare before and after.
+3. Click **Simplify**.
+
+Under Advanced, **Largest change** limits how far the surface can move. A very detailed model can keep more triangles than you asked for because of this limit.
+
+![Drag the line to compare the model before and after.](/images/3d-printing/simplify-comparison.jpg)
+
+*Drag the line to compare the model before and after.*
+
+Next, [change the shape](/3d-printing/shaping) if the model needs adjustments, or [cut it into parts](/3d-printing/cuts-and-joints) to fit your printer.

@@ -1,0 +1,63 @@
+---
+title: "Add hardware, logos and part markings"
+sidebarTitle: "Hardware and text"
+description: "Add magnets, inserts, fastener holes, strap mounts, cable passages, repeated hardware, text, logos and matching part numbers."
+---
+
+Use the **Hardware** and **Text** tool groups to add practical attachment points and markings to your printable parts. Check the fit of real hardware and inspect the resulting geometry before printing.
+
+## Add hardware
+
+1. Click the spot on the model where the hardware goes.
+2. Choose a tool under **Hardware**.
+3. Enter the sizes in the window. Measure your real hardware, or use the size the maker gives.
+4. Look at the preview and confirm it.
+
+| **Tool** | **What it makes** |
+| --- | --- |
+| Magnet Pocket | A pocket that sinks a magnet into the surface |
+| Raised Magnet Mount | A mount that holds a magnet above a thin wall. The magnet needs glue |
+| Insert Pocket | A hole for a heat-set insert |
+| Raised Insert Mount | A mount that holds a heat-set insert above a thin wall |
+| Captive Nut | A pocket that keeps a nut from turning |
+| Side-Entry Nut | A mount that a nut slides into from the side |
+| Screw Hole | A hole with a flat seat for the screw head |
+| Countersunk Screw Hole | A hole for a cone-shaped screw head |
+| Rivet Hole | A hole for a rivet |
+| Dowel Socket | A socket for an alignment pin |
+| Strap Slot | A slot that a strap passes through |
+| Strap Anchor | A raised bridge that a strap loops under |
+| Cable Passage | A passage or channel for a cable |
+
+![The green dot marks the spot you clicked.](/images/3d-printing/hardware-placement.jpg)
+
+*The green dot marks the spot you clicked.*
+
+### Add several at once
+
+Choose **Hardware → Repeat Hardware...** to place one kind in a row or a grid of up to 16. The spot you clicked is the middle of the pattern. Set the number and the spacing. On curved armor, turn on **Project centers to the curved surface** so that each one follows the surface.
+
+For a Strap Anchor, Raised Magnet Mount or Raised Insert Mount on curved armor, also turn on **Conform base to curved armor**.
+
+### Change or remove hardware
+
+Select the part and look under **Hardware** in Inspect. Click **Edit...** or **Remove**. This works for hardware that was added with **Keep editable pattern** on, until you change the shape of the part in another way.
+
+### Save sizes and test the fit
+
+In a hardware window, click **Save As...** under My hardware presets to keep a set of sizes on this computer. **Assembly → Hardware Test Pieces...** makes four numbered samples with a little more room each time, for magnets, inserts, nuts and rivets. Print them in your material and use the size that fits best.
+
+Test pieces replace the print work of the piece that is open. Undo brings it back.
+
+## Add text and numbers
+
+For Text, Logo and Part Number, click a spot on the model first.
+
+- **Text:** type the words, choose a font, and set the height and depth. Turn on **Engrave into surface** to cut the text in instead of raising it.
+- **Logo:** the same, with a filled SVG drawing.
+- **Part Number:** puts a number on a flat face.
+- **Joint Numbers:** engraves matching numbers on both sides of every joint, so you know which parts go together. It works on flat cuts, and you do not need to click a spot.
+
+If text is refused on a curved surface, make it smaller or pick a flatter spot. To follow a curved surface with text or a logo, turn on **Wrap onto curved surface**.
+
+Next, [arrange the finished parts](/3d-printing/beds-and-arrangement) and [check assembly](/3d-printing/assembly-and-slicer-marks).

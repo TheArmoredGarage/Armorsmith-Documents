@@ -104,7 +104,15 @@
           {
             "group": "3D printing",
             "pages": [
-              "3d-printing/overview"
+              "3d-printing/overview",
+              "3d-printing/print-setups",
+              "3d-printing/check-and-repair",
+              "3d-printing/shaping",
+              "3d-printing/cuts-and-joints",
+              "3d-printing/hardware-and-text",
+              "3d-printing/beds-and-arrangement",
+              "3d-printing/assembly-and-slicer-marks",
+              "3d-printing/export-and-troubleshooting"
             ]
           },
           {
