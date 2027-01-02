@@ -42,6 +42,7 @@
             "group": "Interface",
             "pages": [
               "interface/overview",
+              "interface/toolbars",
               "interface/viewport-navigation",
               "interface/mesh-level-of-detail",
               "interface/translate-tool",
@@ -125,7 +126,9 @@
             "group": "Painting",
             "pages": [
               "painting/paint-materials",
-              "painting/paint-tutorial"
+              "painting/paint-tutorial",
+              "painting/decals",
+              "painting/weathering"
             ]
           },
           {
