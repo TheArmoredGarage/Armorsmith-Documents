@@ -4,10 +4,6 @@ sidebarTitle: "Layered bracer tutorial"
 description: "Draft a measured base, form it, add raised trim, and check the fitted and printed results."
 ---
 
-<Info>
-These instructions are for **Armorsmith Designer 2.1.1.0**. Earlier versions, including 2.1.0.10, can show different panels and labels.
-</Info>
-
 Build a practice bracer from a **180 × 100 mm** base with two **40 × 25 mm** raised pieces. Use **6 mm** foam for the base and **2 mm** foam for the details. These are practice dimensions; fit the finished design to the wearer before using final material.
 
 ## 1. Draw and size the base
@@ -15,38 +11,38 @@ Build a practice bracer from a **180 × 100 mm** base with two **40 × 25 mm** r
 1. Open Workshop and create a blank workspace.
 2. Use **Create → Rectangle** above the 2D view and complete a rectangle.
 3. Select it and open **Inspect**. Set Width to **180 mm** and Height to **100 mm**, using equivalent values if your display units differ.
-4. Right-click the closed outline and choose **Promote To Foam Pattern**.
-5. Click **Edit Foam** and set Thickness to **6 mm** on the Pattern tab.
+4. Select the closed outline and click **Make Foam**.
+5. Click **Shape Foam** and set Thickness to **6 mm**.
 
 **Check:** The flat outline is visible in 2D and a solid appears in the 3D preview. If the preview is hidden, enable **Foam** in the pattern tools.
 
 ## 2. Refine the cut outline
 
-Open **Edit Shape** and choose **Vertex** or **Segment** to make a small change to a corner or curve. In builds with the updated corner tools, select a corner in Vertex mode and use **Fillet Corner…** for a small radius or **Chamfer Corner…** for a straight cut. Drag to preview, or right-click the corner marker for an exact value. See [Shape creation and corners](/patterns/shape-creation-and-corners) for the complete procedure.
+Open **Edit Shape** and choose **Vertex** or **Segment** to make a small change to a corner or curve. Select a corner in Vertex mode and use **Fillet Corner…** for a small radius or **Chamfer Corner…** for a straight cut. Drag to preview, or right-click the corner marker for an exact value. See [Shape creation and corners](/patterns/shape-creation-and-corners) for the complete procedure.
 
-Keep the outline closed and avoid crossing edges. Use **Edit → Undo** if the change damages the outline. Click **Done**, then reopen Edit Foam.
+Keep the outline closed and avoid crossing edges. Use **Edit → Undo** if the change damages the outline. Click **Done**, then reopen Shape Foam.
 
 ## 3. Form the bracer
 
-1. On Pattern, choose **Horizontal Bend** in Form.
+1. In Shape Foam, choose **Bend Across** in Form.
 2. Set **Bend (Degrees)** to **90**.
-3. Orbit the 3D view to inspect the bend. Use **Advanced Forming → Reverse Forming Direction** if it bends the wrong way.
+3. Orbit the 3D view to inspect the bend. Use a negative angle if it bends the wrong way.
 4. Release any slider and let the final preview settle.
 
 **Check:** The formed piece changes in 3D while the flat cut outline stays available in 2D.
 
 ## 4. Finish the base edge
 
-In **Edge Finish**, choose **Angle Cut (45 Degrees)**, set Units to **% Of Foam Thickness**, and Depth to **50**. On a 6 mm base, this means 3 mm down and 3 mm inward. Orbit to inspect the edge.
+In **Edge Finish**, choose **Bevel 45°** and set the percentage depth to **50%**. On a 6 mm base, this means 3 mm down and 3 mm inward. Orbit to inspect the edge.
 
 ## 5. Create the raised pieces
 
 1. Create two more rectangles. In Inspect, size each to **40 × 25 mm**.
 2. Leave them apart in the 2D cutting layout.
-3. Select the base, open **Edit Foam → Layers**, and choose **Use Selected Pattern As Base** if needed.
+3. Select the base, open **Stack**, and choose **Use Selected As Base** if needed.
 4. Click **Add Layer** and select that layer as the destination.
-5. Use **Choose Patterns…** to select the two closed rectangles and confirm their addition.
-6. Double-click each raised pattern row to open Pattern and set its Thickness to **2 mm**.
+5. Use **Choose Pieces...** to select the two closed rectangles and add the checked pieces.
+6. Select each raised piece, open Shape Foam, and set its Thickness to **2 mm**.
 
 Eligible outlines are promoted when added. If a piece is rejected, read the message and check its size, closed outline, and fit within the base.
 
@@ -54,21 +50,21 @@ Eligible outlines are promoted when added. If a piece is rejected, read the mess
 
 Select the layer and set **Height Above Base** to **0 mm**, so the raised pieces sit directly on the base's outer surface. This value excludes the base's 6 mm thickness.
 
-Select a raised pattern in the 3D view and use **Translate** to move it across the base with local X/Y handles. Use **Rotate** for local Z rotation. Keep its whole outline inside the base. Move the second piece similarly.
+Select a raised pattern in the 3D view and use **Move Foam** to move it across the base with local X/Y handles. Use **Rotate Foam** for local Z rotation. Keep its whole outline inside the base. Move the second piece similarly.
 
 **Check:** Both pieces follow the bend. Their assembly positions change without moving their flat paper templates. Use Undo/Redo to check one placement edit.
 
 ## 7. Color and inspect the stack
 
-Give the base a neutral Preview Color and the trim a contrasting color. Use a layer color action for a common starting color, then override one selected pattern if useful. A shared edit applies to the selected targets, so check the target name first.
+Create or choose contrasting materials in **Browse → Materials**. Assign a neutral **Base Material** to the base in Shape Foam, then use the layer's **Base Material** in Stack to assign the trim finish.
 
-Give one 2 mm detail a Rounded edge at 50% depth for a 1 mm radius. Inspect it from the side. Move Up/Down changes layer list order, not physical height.
+Give one 2 mm detail a Rounded edge at 50% depth for a 1 mm radius. Inspect it from the side. Move Up In List / Move Down In List changes layer list order, not physical height.
 
 ## 8. Fit and save
 
-Enable **Attach As Part** for the base and attach the workspace to a forearm slot when needed. Use **Refresh Costume Meshes** after changing the patterns, then inspect the generated part in Costume. Refresh preserves placement but replaces mesh edits; save a copy before refreshing further mesh work.
+Attach the workspace to the forearm and inspect the fitted geometry in Costume. Save a separate copy before replacing geometry that has been edited further.
 
-Check clearance against the avatar from several views. Save the costume, reopen it, and check that the layer heights, preview colors, and placement remain as intended.
+Check clearance against the avatar from several views. Save the costume, reopen it, and check that the layer heights, materials, and placement remain as intended.
 
 ## 9. Check the cut templates
 
