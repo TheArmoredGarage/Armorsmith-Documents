@@ -14,17 +14,17 @@
         "tab": "Manual",
         "groups": [
           {
-            "group": "Introduction",
+            "group": "Start here",
             "pages": [
               "introduction",
               "getting-started/installation",
+              "getting-started/system-requirements",
               "getting-started/licensing",
-              "getting-started/license-agreement",
-              "getting-started/system-requirements"
+              "getting-started/license-agreement"
             ]
           },
           {
-            "group": "Getting Started",
+            "group": "Getting started tutorials",
             "pages": [
               "getting-started/first-costume",
               "getting-started/measure-avatar",
@@ -36,28 +36,6 @@
               "getting-started/first-pattern-layout",
               "getting-started/print-first-template",
               "getting-started/share-and-export"
-            ]
-          },
-          {
-            "group": "Interface",
-            "pages": [
-              "interface/overview",
-              "interface/toolbars",
-              "interface/viewport-navigation",
-              "interface/mesh-level-of-detail",
-              "interface/translate-tool",
-              "interface/rotate-tool",
-              "interface/scale-tool",
-              "interface/ffd-tool",
-              "interface/measurement-tool",
-              "interface/transform-panel",
-              "interface/menu-bar",
-              "interface/costume-files",
-              "interface/costume-format-reference",
-              "interface/preferences",
-              "interface/lighting",
-              "interface/workspaces-panel",
-              "interface/property-grid"
             ]
           },
           {
@@ -75,7 +53,7 @@
             ]
           },
           {
-            "group": "Working with Parts",
+            "group": "Fit and edit parts",
             "pages": [
               "parts/importing-models",
               "parts/linked-files",
@@ -83,12 +61,11 @@
               "parts/transforming-parts",
               "parts/fit-checker",
               "parts/grouping-and-measuring",
-              "parts/materials",
               "parts/exporting-costumes"
             ]
           },
           {
-            "group": "Templates & Patterns",
+            "group": "Workshop and patterns",
             "pages": [
               "patterns/patterns-workspace",
               "patterns/layers-and-groups",
@@ -100,9 +77,17 @@
             ]
           },
           {
-            "group": "Foam patterns",
+            "group": "Foam fabrication",
             "pages": [
               "foam-preview/overview",
+              {
+                "group": "Virtual Foil",
+                "pages": [
+                  "virtual-foil/overview",
+                  "virtual-foil/edit-patterns",
+                  "virtual-foil/review-and-finish"
+                ]
+              },
               "foam-preview/drawing-and-editing",
               "foam-preview/thickness-and-forming",
               "foam-preview/edge-style",
@@ -123,12 +108,35 @@
             ]
           },
           {
-            "group": "Painting",
+            "group": "Materials and painting",
             "pages": [
+              "parts/materials",
               "painting/paint-materials",
               "painting/paint-tutorial",
               "painting/decals",
               "painting/weathering"
+            ]
+          },
+          {
+            "group": "Interface reference",
+            "pages": [
+              "interface/overview",
+              "interface/toolbars",
+              "interface/viewport-navigation",
+              "interface/mesh-level-of-detail",
+              "interface/translate-tool",
+              "interface/rotate-tool",
+              "interface/scale-tool",
+              "interface/ffd-tool",
+              "interface/measurement-tool",
+              "interface/transform-panel",
+              "interface/menu-bar",
+              "interface/costume-files",
+              "interface/costume-format-reference",
+              "interface/preferences",
+              "interface/lighting",
+              "interface/workspaces-panel",
+              "interface/property-grid"
             ]
           },
           {
